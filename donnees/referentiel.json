@@ -1,0 +1,191 @@
+{
+ "etablissements": {
+  "ETAB01": "Afriland First Bank",
+  "ETAB02": "CCA Bank",
+  "ETAB03": "Commercial Bank Cameroun",
+  "ETAB04": "Express Union Finance",
+  "ETAB05": "Express Exchange Financial"
+ },
+ "agrements": {
+  "ETAB01": [
+   "Administration publique",
+   "Société Alpha SARL"
+  ],
+  "ETAB02": [
+   "Administration publique",
+   "Société Beta SA"
+  ]
+ },
+ "employeurs": [
+  "Administration publique",
+  "Société Alpha SARL",
+  "Société Beta SA",
+  "Autre"
+ ],
+ "produits": {
+  "AFB-CONSO": {
+   "etablissement": "ETAB01",
+   "libelle": "Crédit consommation",
+   "duree_max": 24,
+   "taux": 14.5,
+   "documents": [
+    "AVI",
+    "attestation de travail",
+    "bulletin de paie",
+    "demande écrite",
+    "NIU",
+    "pièce d'identité",
+    "plan de localisation"
+   ],
+   "documents_prive": [
+    "contrat de travail"
+   ]
+  },
+  "AFB-AUTO": {
+   "etablissement": "ETAB01",
+   "libelle": "Crédit automobile",
+   "duree_max": 48,
+   "taux": null,
+   "documents": [],
+   "documents_prive": []
+  },
+  "AFB-IMMO": {
+   "etablissement": "ETAB01",
+   "libelle": "Crédit immobilier",
+   "duree_max": 84,
+   "taux": null,
+   "documents": [],
+   "documents_prive": []
+  },
+  "AFB-SCO": {
+   "etablissement": "ETAB01",
+   "libelle": "Crédit scolaire",
+   "duree_max": 10,
+   "taux": 10.75,
+   "documents": [],
+   "documents_prive": []
+  },
+  "CCA-CONSO": {
+   "etablissement": "ETAB02",
+   "libelle": "Prêt à la consommation",
+   "duree_max": 84,
+   "taux": null,
+   "documents": [
+    "AVI",
+    "attestation de domiciliation",
+    "attestation de travail",
+    "justificatifs d'autres revenus",
+    "centrale des risques",
+    "contrat de travail",
+    "demande écrite",
+    "formulaire d'assurance",
+    "pièce d'identité"
+   ],
+   "documents_prive": []
+  },
+  "CCA-PERSO": {
+   "etablissement": "ETAB02",
+   "libelle": "Prêt personnel",
+   "duree_max": 11,
+   "taux": null,
+   "documents": [],
+   "documents_prive": []
+  },
+  "CCA-SCO": {
+   "etablissement": "ETAB02",
+   "libelle": "Crédit scolaire et universitaire",
+   "duree_max": 11,
+   "taux": 11.5,
+   "documents": [
+    "AVI",
+    "billet à ordre",
+    "demande écrite",
+    "NIU",
+    "pièce d'identité",
+    "plan de localisation"
+   ],
+   "documents_prive": [
+    "attestation de présence",
+    "fiche d'assurance",
+    "liste des bénéficiaires"
+   ]
+  },
+  "CBC-AMORT": {
+   "etablissement": "ETAB03",
+   "libelle": "Prêt amortissable",
+   "duree_max": 120,
+   "taux": null,
+   "documents": [
+    "demande écrite"
+   ],
+   "documents_prive": []
+  },
+  "CBC-SCO": {
+   "etablissement": "ETAB03",
+   "libelle": "Crédit scolaire",
+   "duree_max": 10,
+   "taux": null,
+   "documents": [
+    "demande écrite"
+   ],
+   "documents_prive": []
+  },
+  "EUF-EVT": {
+   "etablissement": "ETAB04",
+   "libelle": "Crédit événements familiaux",
+   "duree_max": null,
+   "taux": null,
+   "documents": [],
+   "documents_prive": []
+  },
+  "EUF-PRESAL": {
+   "etablissement": "ETAB04",
+   "libelle": "Crédit présalaire",
+   "duree_max": null,
+   "taux": null,
+   "documents": [
+    "bulletin de paie",
+    "NIU",
+    "photos d'identité (2)",
+    "pièce d'identité",
+    "plan de localisation"
+   ],
+   "documents_prive": []
+  },
+  "EUF-SCO": {
+   "etablissement": "ETAB04",
+   "libelle": "Crédit scolaire",
+   "duree_max": null,
+   "taux": null,
+   "documents": [],
+   "documents_prive": []
+  },
+  "EEF-AUTO": {
+   "etablissement": "ETAB05",
+   "libelle": "Crédit automobile",
+   "duree_max": null,
+   "taux": null,
+   "documents": [],
+   "documents_prive": []
+  },
+  "EEF-CONSO": {
+   "etablissement": "ETAB05",
+   "libelle": "Crédit consommation",
+   "duree_max": null,
+   "taux": null,
+   "documents": [
+    "justificatif d'activité",
+    "pièce d'identité"
+   ],
+   "documents_prive": []
+  },
+  "EEF-IMMO": {
+   "etablissement": "ETAB05",
+   "libelle": "Crédit immobilier",
+   "duree_max": null,
+   "taux": null,
+   "documents": [],
+   "documents_prive": []
+  }
+ }
+}
