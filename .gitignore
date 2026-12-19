@@ -1,15 +1,30 @@
-# Python bytecode and caches
+# Python
 __pycache__/
 *.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
 
-# Virtual environments
+# Environnements virtuels
 .venv/
 venv/
 env/
 
-# IDE settings
-.idea/
+# Streamlit : secrets locaux (config.toml reste versionné)
+.streamlit/secrets.toml
 
-# Local secrets and configuration
-.env
-*.env
+# Copies de sauvegarde de l'ontologie (avant une démonstration)
+*.owl.bak
+*_sauvegarde.owl
+*.owl~
+
+# Protégé
+catalog-v001.xml
+
+# Éditeurs et systèmes
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
